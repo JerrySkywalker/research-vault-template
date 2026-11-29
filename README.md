@@ -2,6 +2,16 @@
 
 A public, Git-native research knowledge vault that is compatible with Obsidian, aware of Zotero ownership, and designed for careful human-and-agent collaboration.
 
+## Quick start
+
+1. Create a private repository from this template. Use [v1.1.0](https://github.com/JerrySkywalker/research-vault-template/releases/tag/v1.1.0) as the stable reference and record the exact source you adopt.
+2. Open the clone as an Obsidian vault; only stable baseline settings are tracked.
+3. Create a project portal that links to its executable design-lab repository.
+4. Record durable assets with logical `asset_ref` values and provenance, not absolute paths.
+5. Commit reviewable knowledge changes.
+
+Follow [specialization](docs/SPECIALIZATION.md) to establish the instance identity and review baseline.
+
 ## Model
 
 The vault holds cross-project knowledge. Each design-lab repository holds its own executable research state and evidence. Zotero owns bibliographic records and managed attachments. Durable large assets live in `ResearchLibrary`; high-churn execution belongs in a local work area and rebuildable output belongs in a cache. These locations are roles, not a synchronization system.
@@ -40,14 +50,6 @@ For mathematics, use the optional [mathematical knowledge guide](docs/MATHEMATIC
 Capture authorized material in `inbox/`, promote it deliberately, and make canonical refactors reviewable Git changes. Keep project code, experiment registers, run histories, and adopted designs in their canonical design-lab repository. Keep Zotero databases, attachment trees, and durable binary assets out of this repository.
 
 The [governance contract](docs/GOVERNANCE.md) defines `CAPTURE`, `ROUTINE_UPDATE`, and `CANONICAL_CHANGE`, the human review gate, evidence and decision boundaries, and ordinary Git handling for concurrent work.
-
-## Quick start
-
-1. Create a private repository from this template.
-2. Open the clone as an Obsidian vault; only stable baseline settings are tracked.
-3. Create a project portal that links to its executable design-lab repository.
-4. Record durable assets with logical `asset_ref` values and provenance, not absolute paths.
-5. Commit reviewable knowledge changes.
 
 ## Template evolution
 
