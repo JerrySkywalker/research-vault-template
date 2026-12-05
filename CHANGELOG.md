@@ -2,6 +2,11 @@
 
 This file records public template changes. An instance has its own history and does not inherit a later template release automatically.
 
+## v1.2.0
+
+- Added exact project reference and review guidance for reusable results and adverse evidence.
+- Preserved independent Vault and Lab state, existing notes, and the optional-tool boundary.
+
 ## v1.1.0
 
 - Added optional mathematical concept, method, and literature guidance with a synthetic note that links to a formal declaration at an exact source revision.

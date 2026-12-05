@@ -21,3 +21,6 @@ Project code, experiment registers, run histories, raw results, adopted architec
 ## Review and Git
 
 Canonical refactors use a review branch or another explicitly reviewable Git change. Direct commit is appropriate only when the admitted scope explicitly grants it. Keep capture changes narrow; do not bulk-rewrite knowledge merely to reorganize it. Follow `AGENTS.md` for the ownership boundary.
+
+
+For reusable material derived from a project, use [exact project references](PROJECT_REFERENCES.md) and include contrary findings and scope conditions in the promotion review.
