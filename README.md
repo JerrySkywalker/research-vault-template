@@ -4,7 +4,7 @@ A public, Git-native research knowledge vault that is compatible with Obsidian, 
 
 ## Quick start
 
-1. Create a private repository from this template. Use [v1.1.0](https://github.com/JerrySkywalker/research-vault-template/releases/tag/v1.1.0) as the stable reference and record the exact source you adopt.
+1. Create a private repository from this template. Use [v1.2.0](https://github.com/JerrySkywalker/research-vault-template/releases/tag/v1.2.0) as the stable reference and record the exact source you adopt.
 2. Open the clone as an Obsidian vault; only stable baseline settings are tracked.
 3. Create a project portal that links to its executable design-lab repository.
 4. Record durable assets with logical `asset_ref` values and provenance, not absolute paths.
@@ -32,6 +32,8 @@ asset_ref: projects/<project>/<artifact>
 - `terminology/` — reviewed cross-project bilingual canonical terms, not project-local vocabulary.
 - `maps/` — human and agent navigation maps.
 - `templates/` and `bibliography/` — reusable note material and bibliographic-facing Markdown.
+
+For an exact Project Lab citation and a separately reviewed reusable note, read [project reference guidance](docs/PROJECT_REFERENCES.md).
 
 ## Start a note
 
